@@ -1,0 +1,286 @@
+[
+    {
+        "id": "id_1_10",
+        "table": "table_1",
+        "fillHeader": "QA_Transparent",
+        "level_2": [
+            {
+                "id": "id_1_1",
+                "image": "1",
+                "idHeader1": "CAZ-1000001",
+                "idHeader2": "QA_Transparent",
+                "name": "",
+                "level_3": [
+                    {
+                        "large_text": "This is a standard large text field entry used to verify that multi-line and long-form content displays and saves correctly within the table cell without truncation issues.",
+                        "simple_text": "Simple Text A1",
+                        "number": 42,
+                        "date": "2026-07-22",
+                        "price": "$100.50",
+                        "phone": "(111)123-4567",
+                        "zip_code": "12345",
+                        "email": "valid.user@example.com",
+                        "dropdown": ["Option A", "Option B", "Option C"],
+                        "link": "https://www.example.com"
+                    },
+                    {
+                        "large_text": "",
+                        "simple_text": "",
+                        "number": -15.75,
+                        "date": null,
+                        "price": "99",
+                        "phone": "+12223334444",
+                        "zip_code": "12345-6789",
+                        "email": "invalid-email-format",
+                        "dropdown": ["Red", "Green", "Blue", "Yellow"],
+                        "link": "http://sub.example.co.uk/path?query=test&x=1"
+                    },
+                    {
+                        "large_text": null,
+                        "simple_text": "O'Reilly & Sons - Symbols !@#$%^&*()_+",
+                        "number": "1000",
+                        "date": "",
+                        "price": "$1,234.56",
+                        "phone": "8885556666",
+                        "zip_code": "1234",
+                        "email": "user.name+tag@domain.com",
+                        "dropdown": ["Small", "Medium", "Large"],
+                        "link": ""
+                    }
+                ]
+            },
+            {
+                "id": "id_1_2",
+                "image": "2",
+                "idHeader1": "CAZ-1000002",
+                "idHeader2": "",
+                "name": "Alex Johnson",
+                "level_3": [
+                    {
+                        "large_text": "   Leading and trailing whitespace text with    multiple   internal   spaces   preserved for trimming validation.   ",
+                        "simple_text": 999,
+                        "number": 0,
+                        "date": "07/22/2026",
+                        "price": "0.00",
+                        "phone": "123-456-7890",
+                        "zip_code": "00000",
+                        "email": "@missingusername.com",
+                        "dropdown": ["Yes", "No", "Maybe", "N/A"],
+                        "link": "www.noscheme-url.com"
+                    },
+                    {
+                        "large_text": "N/a",
+                        "simple_text": null,
+                        "number": 3.14159,
+                        "date": "2026-13-45",
+                        "price": "-$50.00",
+                        "phone": "555.123.4567",
+                        "zip_code": "90210-1234",
+                        "email": "plainaddress",
+                        "dropdown": ["Priority 1", "Priority 2", "Priority 3"],
+                        "link": "ftp://files.example.com/doc.pdf"
+                    },
+                    {
+                        "large_text": "A very long descriptive block of text that repeats certain phrases to test cell height and scroll behavior when the content significantly exceeds the visible area of a standard table cell in the rendered layout.",
+                        "simple_text": "Café Münchën 日本語 🚗",
+                        "number": null,
+                        "date": "2026-07-22T10:30:00Z",
+                        "price": "$0.5",
+                        "phone": "",
+                        "zip_code": "",
+                        "email": "test@sub.domain.example.com",
+                        "dropdown": ["Approved", "Pending", "Rejected"],
+                        "link": "https://example.com/path with spaces"
+                    }
+                ]
+            },
+            {
+                "id": "id_1_3",
+                "image": "3",
+                "idHeader1": "",
+                "idHeader2": "999",
+                "name": "Morgan Lee",
+                "level_3": [
+                    {
+                        "large_text": "TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText",
+                        "simple_text": "   ",
+                        "number": 2500000,
+                        "date": "2026/07/22",
+                        "price": "1999.99",
+                        "phone": "1234567890",
+                        "zip_code": "99999-0000",
+                        "email": "no-at-symbol.com",
+                        "dropdown": ["Tier 1", "Tier 2", "Tier 3", "Tier 4"],
+                        "link": "https://example.com:8080/secure?token=abc123"
+                    },
+                    {
+                        "large_text": false,
+                        "simple_text": 123,
+                        "number": "not_a_number",
+                        "date": "2026-02-30",
+                        "price": "$",
+                        "phone": "(999) 888-7777",
+                        "zip_code": "ABCDE",
+                        "email": "user@domain",
+                        "dropdown": ["Active", "Inactive"],
+                        "link": "example.com"
+                    },
+                    {
+                        "large_text": null,
+                        "simple_text": null,
+                        "number": null,
+                        "date": null,
+                        "price": null,
+                        "phone": null,
+                        "zip_code": null,
+                        "email": null,
+                        "dropdown": null,
+                        "link": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "id_2_10",
+        "table": "table_2",
+        "fillHeader": 555,
+        "level_2": [
+            {
+                "id": "id_2_1",
+                "image": "1",
+                "idHeader1": "CAZ-2000001",
+                "idHeader2": "header_2_10",
+                "name": "",
+                "level_3": [
+                    {
+                        "large_text": "Standard duplicable block entry with fully valid data across all column types for baseline regression testing purposes.",
+                        "simple_text": "Simple Text D1",
+                        "number": 7.5,
+                        "date": "2026-08-01",
+                        "price": "$250",
+                        "phone": "(212)555-0198",
+                        "zip_code": "10001",
+                        "email": "jane.doe@company.org",
+                        "dropdown": ["North", "South", "East", "West"],
+                        "link": "https://company.org/reports/q3"
+                    },
+                    {
+                        "large_text": "Second row of valid data with a slightly longer description to check normal wrapping behavior across two or three lines of text.",
+                        "simple_text": "Text_D2",
+                        "number": -3,
+                        "date": "2026-01-15",
+                        "price": "49.99",
+                        "phone": "+442071838750",
+                        "zip_code": "20500-0003",
+                        "email": "support@help-desk.io",
+                        "dropdown": ["Draft", "In Review", "Published"],
+                        "link": "http://reports.company.org/2026/summary.pdf"
+                    },
+                    {
+                        "large_text": "",
+                        "simple_text": "",
+                        "number": "",
+                        "date": "",
+                        "price": "",
+                        "phone": "",
+                        "zip_code": "",
+                        "email": "",
+                        "dropdown": [],
+                        "link": ""
+                    }
+                ]
+            },
+            {
+                "id": "id_2_2",
+                "image": "2",
+                "idHeader1": "CAZ-2000002",
+                "idHeader2": "",
+                "name": "Alex Johnson",
+                "level_3": [
+                    {
+                        "large_text": "Edge case row testing an email address with subdomains, a plus alias tag, and mixed case letters for normalization checks.",
+                        "simple_text": "MixedCASE Text",
+                        "number": 100000000,
+                        "date": "2099-12-31",
+                        "price": "$3,000,000.00",
+                        "phone": "9165551212",
+                        "zip_code": "94105",
+                        "email": "Test.User+Alias@Sub.Domain.COM",
+                        "dropdown": ["Gold", "Silver", "Bronze"],
+                        "link": "https://xn--80ak6aa92e.com"
+                    },
+                    {
+                        "large_text": "Short.",
+                        "simple_text": "!!!",
+                        "number": -0.01,
+                        "date": "1900-01-01",
+                        "price": "-5",
+                        "phone": "000-000-0000",
+                        "zip_code": "00501",
+                        "email": "a@b.co",
+                        "dropdown": ["Enabled", "Disabled", "Pending", "Archived"],
+                        "link": "javascript:alert(1)"
+                    },
+                    {
+                        "large_text": "Testing another duplicate value pattern.",
+                        "simple_text": "Testing another duplicate value pattern.",
+                        "number": 1,
+                        "date": "2026-07-22",
+                        "price": "$1",
+                        "phone": "(111)123-4567",
+                        "zip_code": "12345",
+                        "email": "valid.user@example.com",
+                        "dropdown": ["Option A", "Option B", "Option C"],
+                        "link": "https://www.example.com"
+                    }
+                ]
+            },
+            {
+                "id": "id_2_3",
+                "image": "3",
+                "idHeader1": "",
+                "idHeader2": "idHeader2_3",
+                "name": "Morgan Lee",
+                "level_3": [
+                    {
+                        "large_text": "Final QA row combining a price without currency symbol, a phone with an extension, and a dropdown with four sequential steps.",
+                        "simple_text": "Final Row",
+                        "number": 3.0,
+                        "date": "06-22-2026",
+                        "price": "1250.00",
+                        "phone": "(555)123-4567 ext.204",
+                        "zip_code": "33109",
+                        "email": "qa.tester@tech-suite.com",
+                        "dropdown": ["Step 1", "Step 2", "Step 3", "Step 4"],
+                        "link": "https://dev-claims.tech-suite.com/login?0"
+                    },
+                    {
+                        "large_text": "Duplicate row 2 for repetition testing across duplicable blocks, mirroring row 1 exactly.",
+                        "simple_text": "Final Row",
+                        "number": 3.0,
+                        "date": "06-22-2026",
+                        "price": "1250.00",
+                        "phone": "(555)123-4567 ext.204",
+                        "zip_code": "33109",
+                        "email": "qa.tester@tech-suite.com",
+                        "dropdown": ["Step 1", "Step 2", "Step 3", "Step 4"],
+                        "link": "https://dev-claims.tech-suite.com/login?0"
+                    },
+                    {
+                        "large_text": "Duplicate row 3 for repetition testing across duplicable blocks, mirroring row 1 exactly.",
+                        "simple_text": "Final Row",
+                        "number": 3.0,
+                        "date": "06-22-2026",
+                        "price": "1250.00",
+                        "phone": "(555)123-4567 ext.204",
+                        "zip_code": "33109",
+                        "email": "qa.tester@tech-suite.com",
+                        "dropdown": ["Step 1", "Step 2", "Step 3", "Step 4"],
+                        "link": "https://dev-claims.tech-suite.com/login?0"
+                    }
+                ]
+            }
+        ]
+    }
+]
